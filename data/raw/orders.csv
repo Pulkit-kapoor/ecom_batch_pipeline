@@ -1,0 +1,5 @@
+order_id,customer_id,product_id,quantity,order_date,order_status
+1001,1,101,1,2024-02-01,completed
+1002,2,102,2,2024-02-01,completed
+1003,3,103,1,2024-02-02,cancelled
+1002,2,102,2,2024-02-01,completed

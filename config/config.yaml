@@ -1,0 +1,7 @@
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+
+output:
+  format: parquet
+  partition_by: order_date
